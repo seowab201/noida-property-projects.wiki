@@ -1,10 +1,10 @@
-	Nirala Aspire Article 
+# Nirala Aspire Noida Extension Nirala Group 
 
 Looking for a home where you can enjoy the easy accessibility of your requirements in a city with less pollution and greenery then Noida Extension is one of the most favoured cities by people in Noida. A city where you can have all the access to amenities you need in your life. Get ready to live a healthier yet astound life with your loved ones at Nirala Aspire “A home you should aspire for”, an affluent project by Nirala Group. 
 
 Don’t miss out on this grand opportunity and grab your pleasure loving apartments at [Nirala Aspire Sector 16 Noida Extension](https://www.niralaaspirenoidaextension.in/) which is a registered residential project with RERA ID - UPRERAPRJ4730 embracing 2 BHK, 3 BHK and 4 BHK opulent and deluxe apartments which will make your life more comfy yet classy. Spread over 20 acres of land, this well located project [Nirala Aspire](https://www.niralaaspirenoidaextension.in/) has come up with fully furnished 1500 launched units varying in size ranging 890 sq. ft to 2480 sq. ft. Nirala Aspire Price List starts from 32.93 Lac upto 91.76* Lac. 
 
-Live and capture an eye-catching view from Nirala Aspire Phase 2 picturesque balcony of the apartments whose possession starts with Sep’18. Breathe a fresh air in the sensational and emerald green environment of Nirala Aspire, a well located project in Noida Extension and enjoy the accessibility of all the amenities like gymnasium, swimming pool, badminton court, cricket pitch, tennis court, lift, 24*7 CCTV surveillance, power backup, car parking, spa, party hall, within complex shopping shops and much more. 
+Live and capture an eye-catching view from [Nirala Aspire Phase 2](http://www.niralaaspirenoidaextension.in/) picturesque balcony of the apartments whose possession starts with Sep’18. Breathe a fresh air in the sensational and emerald green environment of Nirala Aspire, a well located project in Noida Extension and enjoy the accessibility of all the amenities like gymnasium, swimming pool, badminton court, cricket pitch, tennis court, lift, 24*7 CCTV surveillance, power backup, car parking, spa, party hall, within complex shopping shops and much more. 
 
 Have a look at [Nirala Aspire Floor Plan](https://www.niralaaspirenoidaextension.in/floor-plan.html)
 
